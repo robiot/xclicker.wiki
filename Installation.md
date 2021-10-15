@@ -2,7 +2,7 @@
 
 
 ## Portable
-If you don't want to install XCLicker on your system, and just have it as a portable executable, this is how you would do it.
+If you don't want to install XClicker on your system, and just have it as a portable executable, this is how you would do it.
  * Go to the latest [release](https://github.com/robiot/XClicker/releases/latest/) and download the xclicker_portable_amd64.tar.gz
  * Once downloaded, cd into the download folder and run:
 ```
