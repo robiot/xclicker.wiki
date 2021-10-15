@@ -1,4 +1,4 @@
-### Installing XClicker may appear to be difficult, but in reality its very simple and this is how to do it.
+**Installing XClicker may appear to be difficult, but in reality its very simple and this is how to do it.**
 
 
 ## Portable
