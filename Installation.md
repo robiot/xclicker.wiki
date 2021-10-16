@@ -3,12 +3,12 @@
 
 ## Portable
 If you don't want to install XClicker on your system, and just have it as a portable executable, this is how you would do it.
- * Go to the latest [release](https://github.com/robiot/XClicker/releases/latest/) and download the xclicker_portable_amd64.tar.gz
+ * Go to the latest [release](https://github.com/robiot/XClicker/releases/latest/) and download the .AppImage file.
  * Once downloaded, cd into the download folder and run:
 ```
-tar -xvf xclicker_portable_amd64.tar.gz
+chmod +x ./*.AppImage
 ```
-A XClicker executable should now be inside your current directory.
+You should now be able to execute the .AppImage like any other application.
 
 **An Appimage may appear soon**
 
