@@ -3,7 +3,7 @@
 
 ## Portable
 If you don't want to install XClicker on your system, and just have it as a portable executable, this is how you would do it.
- * Go to the latest [release](https://github.com/robiot/XClicker/releases/latest/) and download the .AppImage file.
+ * Go to the [downloads](https://xclicker.pages.dev/downloads) and download the .AppImage file.
  * Once downloaded, cd into the download folder and run:
 ```
 chmod +x ./*.AppImage
@@ -15,7 +15,7 @@ You should now be able to execute the .AppImage like any other application.
 ## Installing
 First you will have to check what Linux distribution you are using. If you are using either Debian or Arch Linux, installation will be easier.
 #### Debian / Ubuntu:
- * Go to the latest [release](https://github.com/robiot/XClicker/releases/latest/) and download the .deb file.
+ * Go to [downloads](https://xclicker.pages.dev/downloads) and download the .deb file.
  * Run `sudo apt-get install ./xclicker_version_amd64.deb` where **version** is the version of the downloaded release.
 
 Or even easier, with an install script:
