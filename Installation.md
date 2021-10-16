@@ -10,8 +10,6 @@ chmod +x ./*.AppImage
 ```
 You should now be able to execute the .AppImage like any other application.
 
-**An Appimage may appear soon**
-
 ## Installing
 First you will have to check what Linux distribution you are using. If you are using either Debian or Arch Linux, installation will be easier.
 #### Debian / Ubuntu:
