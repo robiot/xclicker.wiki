@@ -15,7 +15,7 @@ First you will have to check what Linux distribution you are using. If you are u
 
 Or even easier, with an install script:
 ```
-bash <(curl -s https://raw.githubusercontent.com/robiot/XClicker/main/pkg/deb-install.sh)
+bash <(curl -s https://raw.githubusercontent.com/robiot/xclicker/main/pkg/deb-install.sh)
 ```
 
 #### Arch:
@@ -28,4 +28,12 @@ If you don't have an Aur helper, you can download the PKGBUILD manually.
 git clone https://aur.archlinux.org/xclicker.git
 cd xclicker
 makepkg -si
+```
+
+#### Other distros:
+Its recommended to use the AppImage, but if you really want to install it you can do it with this.
+```
+git clone https://github.com/robiot/xclicker.git
+cd xclicker
+make install
 ```
