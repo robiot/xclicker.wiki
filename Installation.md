@@ -1,6 +1,3 @@
-**Installing XClicker may appear to be difficult, but in reality its very simple and this is how to do it.**
-
-
 ## Portable
 If you don't want to install XClicker on your system, and just have it as a portable executable, this is how you would do it.
  * Go to the [downloads](https://xclicker.pages.dev/downloads) and download the .AppImage file.
