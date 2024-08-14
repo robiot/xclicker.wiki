@@ -58,7 +58,7 @@ You will also need the dependencies which is gtk+-3.0, x11, xi and xtst (may hav
 To make stuff easier, we use a Makefile. So you can compile it normally with `make build`, compile it as a release with `make release` or compile it normally and run it directly with `make all`.
 
 ## Ui
-You can use an app called [Glade](https://glade.gnome.org/) if you want to easily work with the ui.
+You can use an app called [Glade](https://gitlab.gnome.org/GNOME/glade) if you want to easily work with the ui.
 
 ## Packages
 Making packages is really simple with the Makefile.
